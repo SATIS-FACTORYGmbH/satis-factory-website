@@ -37,7 +37,7 @@
   </url>
   <url>
     <loc>https://satis-factory.de/karriere.html</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -58,6 +58,11 @@
   <url>
     <loc>https://satis-factory.de/schreinermeister-arbeitsvorbereitung.html</loc>
     <lastmod>2026-10-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://satis-factory.de/schreinergeselle.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
